@@ -16,14 +16,13 @@ keep_files:
 # Site settings
 title: Vertices Network
 # No more than 155 characters for meta description
-meta_desc: Leverage the blockchain technology in connected devices.
-subtitle: "IoT and Blockchain"
-url: vertices-network.github.io # the base hostname & protocol for your site
+meta_desc: Embedded software consulting for connected devices, firmware, RTOS, Linux, and Android integration.
+subtitle: "Embedded Software"
+url: https://vertices.network # the base hostname & protocol for your site
 # baseurl: "/the/subpath/of/your/site" # Set this value to "" if you want your site to be root
 baseurl: ""
 cover: "/assets/cover.png"
 logo: "/assets/logo.png"
-twitter_username: VerticesNetwork
 github_username:  vertices-network
 
 # Build settings
@@ -41,4 +40,3 @@ descriptions:
 
   - cat: Debugging
     desc: "Debugging related posts"
-    

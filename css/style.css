@@ -31,3 +31,20 @@
 .post-area a:hover {
   color: #0D0017;
 }
+
+.client-logo-link {
+  align-items: center;
+  display: inline-flex;
+  height: 72px;
+  justify-content: center;
+  width: 100%;
+}
+
+.client-logo-image {
+  display: block;
+  height: 56px;
+  max-width: 150px;
+  object-fit: contain;
+  object-position: center;
+  width: 150px;
+}

@@ -157,6 +157,11 @@ font header .navbar-default .navbar-nav li a:hover {
   font-weight: 300;
   text-align: center;
 }
+#slider .block p {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  text-align: center;
+}
 /*--
 	wrapper Start
 --*/

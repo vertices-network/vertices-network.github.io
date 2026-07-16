@@ -31,10 +31,13 @@
 <script src="{{ site.baseurl }}/js/main.js"></script>
 
 <script>
-    window.onload = function() {
-        twitter_share.href = 'https://twitter.com/share?text="{{ page.title }}"%20by%20@VerticesNetwork%20' + encodeURIComponent(location.href) + ''
-        linkedin_share.href = 'https://www.linkedin.com/shareArticle?url=vertices.network' + window.location.pathname
-    }
+    window.addEventListener('load', function() {
+        var linkedinShare = document.getElementById('linkedin_share');
+
+        if (linkedinShare) {
+            linkedinShare.href = 'https://www.linkedin.com/shareArticle?url=' + encodeURIComponent(location.href);
+        }
+    });
 </script>
 
 <!--
