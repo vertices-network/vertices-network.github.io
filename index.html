@@ -1,131 +1,175 @@
 ---
 layout: page
-title: Vertices Network - Embedded Software
+title: Vertices Network | Embedded Software for Connected Products
+description: "Vertices Network helps hardware teams build dependable connected products. Firmware, RTOS, Linux, Android, and device integration—plus open-source R&D for verifiable devices."
 permalink: /
+og_image: /img/home-og.png
 ---
 
-<!-- Slider Start -->
-<section id="slider">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-12">
-        <div class="block">
-          <img src="{{ site.baseurl }}/img/logo.png" alt="Logo"
-            style="display: block;margin-right: auto;margin-left: auto; width: 50%; height: 70%;">
-          <h2 class="animated fadeInUp">Embedded software for connected devices</h2>
-          <p class="animated fadeInUp center-text" style="display: block; width: 100%; text-align: center;">
-            Firmware, RTOS, Linux, and Android integration for hardware teams.
+<main id="home-page">
+  <section id="slider" class="home-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-10 col-md-offset-1">
+          <div class="block home-hero-copy">
+            <img src="{{ site.baseurl }}/img/logo.png" alt="Vertices Network" class="home-hero-logo">
+            <p class="home-kicker">Embedded systems consultancy</p>
+            <h1>Build the connected product<br>you can stand behind.</h1>
+            <p class="home-hero-lede">
+              Vertices Network helps hardware teams turn complex devices into reliable products—from
+              board bring-up and firmware to production-ready integration.
+            </p>
+            <div class="home-hero-actions">
+              <a class="btn home-button home-button-primary" href="mailto:cyril@vertices.network">Talk to us about your product</a>
+              <a class="btn home-button home-button-secondary" href="#built-in-public">What we’re building in public</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" class="home-services">
+    <div class="container">
+      <div class="row">
+        <div class="section-title">
+          <p class="home-section-kicker">What we do</p>
+          <h2>The engineering behind dependable hardware.</h2>
+          <p>We work with product teams at the point where software meets the real world.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-sm-6 col-md-3">
+          <div class="service-item">
+            <i class="ion-ios-cog" style="color:#5DADE2"></i>
+            <h4>Firmware &amp; RTOS</h4>
+            <p>Board bring-up, drivers, Zephyr RTOS, bare-metal firmware, connectivity, and power-sensitive embedded software.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="service-item">
+            <i class="ion-social-tux" style="color:#82E0AA"></i>
+            <h4>Embedded Linux</h4>
+            <p>BSP work, device integration, debugging, build systems, and production support for Linux-based products.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="service-item">
+            <i class="ion-social-android" style="color:#F4D03F"></i>
+            <h4>Android Integration</h4>
+            <p>Hardware-facing services, platform adaptation, system debugging, and product integration around Android devices.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="service-item">
+            <i class="ion-flash" style="color:#BB8FCE"></i>
+            <h4>Production Ready</h4>
+            <p>Reproducible builds, test automation, release support, documentation, and maintainable handoff.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" class="home-clients">
+    <div class="container">
+      <div class="row">
+        <div class="section-title">
+          <p class="home-section-kicker">Selected clients</p>
+          <h2>Trusted with complex connected-device work.</h2>
+          <p>We help teams move confidently from prototype to a product that can ship and evolve.</p>
+        </div>
+      </div>
+      <div class="row home-client-row">
+        <div class="col-sm-4 col-md-4">
+          <a href="https://www.algorand.foundation/" class="client-logo-link">
+            <img src="img/clients/algorand_foundation.svg" alt="Algorand Foundation" class="client-logo-image">
+          </a>
+        </div>
+        <div class="col-sm-4 col-md-4">
+          <a href="https://smartandconnective.com/" class="client-logo-link">
+            <img src="img/clients/logo-sc.png" alt="Smart And Connective" class="client-logo-image">
+          </a>
+        </div>
+        <div class="col-sm-4 col-md-4">
+          <a href="https://www.toolsforhumanity.com/" class="client-logo-link">
+            <img src="img/clients/tools_for_humanity.svg" alt="Tools for Humanity" class="client-logo-image">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="built-in-public">
+    <div class="container">
+      <div class="row home-public-grid">
+        <div class="col-md-6">
+          <p class="home-section-kicker">Built in public</p>
+          <h2>Exploring what trusted machines can do next.</h2>
+          <p class="home-public-lede">
+            Alongside client work, Vertices Network is building the Vertices SDK in public: an
+            open-source initiative for verifiable devices, Physical AI, and the Economy of Things.
           </p>
+          <p>
+            It is a practical R&amp;D effort rooted in the same embedded expertise we bring to client
+            products—machine identity, trustworthy physical evidence, and policy-controlled
+            economic capabilities.
+          </p>
+          <div class="home-public-actions">
+            <a class="btn home-button home-button-dark" href="{{ site.baseurl }}/sdk/">Explore the SDK roadmap</a>
+            <a class="home-text-link" href="https://github.com/vertices-network/vertices-sdk">View the open-source work <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="col-md-5 col-md-offset-1">
+          <div class="home-sdk-card">
+            <div class="home-sdk-card-topline"><span>VERTICES SDK</span><span>IN DEVELOPMENT</span></div>
+            <div class="home-sdk-card-item">
+              <span>01</span>
+              <div><strong>Machine identity</strong><small>Know which device is speaking.</small></div>
+            </div>
+            <div class="home-sdk-card-item">
+              <span>02</span>
+              <div><strong>Verifiable evidence</strong><small>Prove what a device observed.</small></div>
+            </div>
+            <div class="home-sdk-card-item">
+              <span>03</span>
+              <div><strong>Economic capability</strong><small>Allow narrow actions under policy.</small></div>
+            </div>
+            <p class="home-sdk-card-footer">Physical AI · Economy of Things</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Service Start -->
-<section id="service">
-  <div class="container">
-    <div class="row">
-      <div class="section-title">
-        <h2>From prototype to product</h2>
-        <p>
-          Vertices Network helps teams build reliable software for connected hardware.
-        </p>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col-sm-6 col-md-3">
-        <div class="service-item">
-          <i class="ion-ios-cog" style="color:#5DADE2"></i>
-          <h4>Firmware & RTOS</h4>
-          <p>Board bring-up, drivers, Zephyr RTOS, bare-metal firmware, connectivity, and power-sensitive embedded software.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-md-3">
-        <div class="service-item">
-          <i class="ion-social-tux" style="color:#82E0AA"></i>
-          <h4>Embedded Linux</h4>
-          <p>BSP work, device integration, debugging, build systems, and production support for Linux-based products.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-md-3">
-        <div class="service-item">
-          <i class="ion-social-android" style="color:#F4D03F"></i>
-          <h4>Android Integration</h4>
-          <p>Hardware-facing services, platform adaptation, system debugging, and product integration around Android devices.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-md-3">
-        <div class="service-item">
-          <i class="ion-flash" style="color:#BB8FCE"></i>
-          <h4>Production Ready</h4>
-          <p>Reproducible builds, test automation, release support, documentation, and maintainable handoff.</p>
+  <section id="call-to-action" class="home-contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+          <div class="block">
+            <p class="home-section-kicker">Let’s work together</p>
+            <h2>Have a connected product to ship?</h2>
+            <p>Bring us the hard integration work. We’ll help you make it reliable, maintainable, and ready for the next stage.</p>
+            <a class="btn btn-default btn-call-to-action" href="mailto:cyril@vertices.network">Start a conversation</a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="feature">
-  <div class="container" style="vertical-align: middle;">
-    <div class="row">
-      <div class="section-title">
-        <h2>Selected clients</h2>
-        <p>
-          Teams that trusted Vertices Network with complex connected-device work.
-        </p>
-      </div>
-    </div>
-
-    <div class="row" style="vertical-align: middle">
-      <div class="col-sm-4 col-md-4">
-        <a href="https://www.algorand.foundation/" class="client-logo-link">
-          <img src="img/clients/algorand_foundation.svg" alt="Algorand Foundation" class="client-logo-image">
-        </a>
-      </div>
-      <div class="col-sm-4 col-md-4">
-        <a href="https://smartandconnective.com/" class="client-logo-link">
-          <img src="img/clients/logo-sc.png" alt="Smart And Connective" class="client-logo-image">
-        </a>
-      </div>
-      <div class="col-sm-4 col-md-4">
-        <a href="https://www.toolsforhumanity.com/" class="client-logo-link">
-          <img src="img/clients/tools_for_humanity.svg" alt="Tools for Humanity" class="client-logo-image">
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Call to action Start -->
-<section id="call-to-action">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-12">
-        <div class="block">
-          <h2>Let's build your device</h2>
-          <a class="btn btn-default btn-call-to-action" href="mailto:cyril@vertices.network">Contact us</a>
+  <section id="testimonial" class="home-social">
+    <div class="container">
+      <div class="row">
+        <div class="section-title text-center">
+          <h2>Keep in touch</h2>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<!-- Content Start -->
-<section id="testimonial">
-  <div class="container">
-    <div class="row">
-      <div class="section-title text-center">
-        <h2>Let's get in touch</h2>
+      <div class="row">
+        <ul class="social-icons social-index-page">
+          <li><a href="https://www.linkedin.com/company/vertices-network/" aria-label="Vertices Network on LinkedIn"><i class="fa fa-linkedin"></i></a></li>
+          <li><a href="http://github.com/vertices-network" aria-label="Vertices Network on GitHub"><i class="fa fa-github"></i></a></li>
+        </ul>
       </div>
     </div>
-    <div class="row">
-      <ul class="social-icons social-index-page">
-        <li>
-          <a href="https://www.linkedin.com/company/vertices-network/"><i class="fa fa-linkedin"></i></a>
-        </li>
-        <li>
-          <a href="http://github.com/vertices-network"><i class="fa fa-github"></i></a>
-        </li>
-      </ul>
-    </div>
-</section>
+  </section>
+</main>
