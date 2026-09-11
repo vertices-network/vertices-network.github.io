@@ -1,93 +1,107 @@
 ---
 layout: page
-title: Vertices Network - Our Story
+title: About Cyril Fougeray | Vertices Network
+description: "Cyril Fougeray is an embedded software engineer helping hardware teams turn connected-device prototypes into dependable products."
 permalink: /blog/
 ---
-<!-- Slider Start -->
-<section id="global-header">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-12">
-        <div class="block">
-          <h1>Our story</h1>
+
+<main id="about-page">
+  <section id="global-header" class="about-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+          <div class="block">
+            <p class="about-kicker">About Vertices</p>
+            <div class="about-hero-name">
+              <h1><span>Hi</span></h1>
+              <h2>I’m Cyril.</h2>
+            </div>
+            <p>I help teams turn connected-device prototypes into reliable products.</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="row">
-  <div class="col-md-2 col-sm-2">
-  </div>
-  <div class="col-md-8 col-sm-8">
-    <h2>Embedded product experience, not just implementation</h2>
-    <p>
-      Vertices Network is led by Cyril Fougeray, an embedded software engineer with 10+ years of
-      experience, including the past 7 years helping connected-device teams move from prototype hardware
-      to production software. The work sits close to the hardware: firmware, RTOS-based systems,
-      embedded Linux boundaries, secure peripherals, manufacturing diagnostics, and the debugging that
-      happens when real boards meet real product constraints.
-    </p>
-    <p>
-      At Tools for Humanity, Cyril worked on the Orb, a production embedded device combining embedded
-      Linux, multiple microcontrollers, advanced imaging, secure hardware, and manufacturing tooling. He
-      fully owned the firmware for two STM32 microcontrollers,
-      <a href="https://github.com/worldcoin/orb-firmware">built with Zephyr RTOS</a>,
-      while also working on <a href="https://github.com/worldcoin/orb-firmware">Rust software on the Nvidia Jetson</a>
-      Linux side. That work covered secure MCU
-      integration, tamper-aware architecture, board bring-up, sensor and camera integration, diagnostics,
-      and validation across firmware, electrical, RTOS, and Linux layers.
-    </p>
-    <p>
-      Before that, Vertices Network supported Smart &amp; Connective on connected-building products such as
-      smart thermostat and occupancy devices, with low-power microcontroller firmware, wireless
-      communication, sensors, Docker-based workflows, and CI/CD. Earlier product work at Equisense and
-      Spire built the foundation: Bluetooth Low Energy trackers and wearables, bootloaders, firmware
-      updates, power optimization, sensor processing, production releases, and field reliability work.
-    </p>
-    <p>
-      Vertices Network has also built its own open-source embedded tooling, including
-      <a href="https://github.com/vertices-network/c-vertices-sdk">c-vertices-sdk</a>, a portable C
-      library that lets embedded devices connect to Algorand APIs, with examples for Unix-based targets
-      and ESP-IDF.
-    </p>
-    <p>
-      This is the perspective Vertices Network brings to client work: not only writing drivers or fixing
-      isolated bugs, but understanding the full path from first board bring-up to production firmware,
-      manufacturing validation, maintainable build systems, and software that can survive after launch.
-    </p>
-    <blockquote>
-      We help hardware teams turn connected-device prototypes into product-grade embedded software.
-    </blockquote>
-    <p class="col-md-7 col-sm-7"></p>
-    <p class="col-md-5 col-sm-5" style="text-align: center; font-size: 2em">
-      Cyril Fougeray<br />
-      <img src="../img/signature.png" alt="signature" height="140px">
-    </p>
-  </div>
-  <div class="col-md-2 col-sm-2">
-  </div>
-</div>
+  <section class="about-intro about-personal-note">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+          <p class="about-lede">For more than ten years, I have worked close to hardware: firmware, RTOS-based systems, embedded Linux, secure peripherals, manufacturing diagnostics, and the debugging that starts when a device leaves the lab.</p>
+          <p>Vertices is how I bring that experience to teams building connected products. I care about the work that turns a promising prototype into software that can ship, be maintained, and keep working in the field.</p>
+          <img src="{{ site.baseurl }}/img/signature.png" alt="Cyril Fougeray signature" class="about-personal-signature">
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- {% for post in site.posts %}
-<div class="row">
-<div  class="col-md-3">
-  &nbsp;
-</div>
-<div class="post-area col-md-6">
-  <a href="{{ post.url | prepend: site.baseurl }}" class="bold">{{ post.title }}</a>
-  <p class="post-date">{{ post.date | date_to_long_string }} -
+  <section class="about-experience">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2 about-section-heading">
+          <p class="about-section-kicker">Selected experience</p>
+          <h2>A compact background.</h2>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+          <article class="about-experience-item">
+            <span class="about-experience-number">01</span>
+            <div><p class="about-experience-label">Production embedded devices</p><h3>Tools for Humanity</h3><p><a href="https://github.com/worldcoin/orb-firmware" target="_blank" rel="noopener noreferrer">Firmware for STM32 microcontrollers</a> in the Orb, alongside <a href="https://github.com/worldcoin/orb-software" target="_blank" rel="noopener noreferrer">Rust software on Nvidia Jetson</a>—covering Zephyr RTOS, secure MCU integration, board bring-up, sensors, cameras, manufacturing diagnostics, and validation.</p></div>
+          </article>
+          <article class="about-experience-item">
+            <span class="about-experience-number">02</span>
+            <div><p class="about-experience-label">Connected buildings</p><h3>Smart &amp; Connective</h3><p>Low-power firmware, wireless communication, sensors, developer workflows, and CI/CD for smart thermostats and occupancy devices.</p></div>
+          </article>
+          <article class="about-experience-item">
+            <span class="about-experience-number">03</span>
+            <div><p class="about-experience-label">Wearables and field reliability</p><h3>Equisense &amp; Spire</h3><p>Bluetooth Low Energy trackers and wearables, bootloaders, firmware updates, power optimisation, sensor processing, and production releases.</p></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    {% for tag in post.meta %}
-    <span class="{{ tag.class }}">{{ tag.title }}</span>
-    {% endfor %}
-  </p>
-  <p>
-    {{ post.description }}
-  </p>
-</div>
-<div  class="col-md-3">
-  &nbsp;
-</div>
-</div>
-{% endfor %} -->
+  <section class="about-care">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+          <p class="about-section-kicker">What I care about</p>
+          <h2>The unglamorous work that makes a device trustworthy.</h2>
+          <ul>
+            <li>Reliability when the device is in the field, not just on the bench.</li>
+            <li>Clear boundaries between hardware, firmware, and the systems around them.</li>
+            <li>Software that your own team can understand, test, and build on.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-public about-public-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+          <p class="about-section-kicker">Why build in public</p>
+          <h2>I’m also exploring what trusted machines can do next.</h2>
+          <p>Alongside client work, I am building the Vertices SDK in public: an open-source initiative for verifiable devices, Physical AI, and the Economy of Things.<br/>
+              The <a href="https://github.com/vertices-network/c-vertices-sdk" target="_blank" rel="noopener noreferrer">original C SDK</a>, an Algorand wallet for IoT devices, remains available on GitHub.</p>
+          <a class="about-text-link" href="{{ site.baseurl }}/sdk/">Explore the SDK roadmap <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-contact about-contact-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+          <p>If you’re building a connected product, I’d be glad to hear about it.</p>
+          <a class="about-text-link" href="mailto:cyril@vertices.network">cyril@vertices.network</a>
+          <span class="about-contact-divider">·</span>
+          <a class="about-text-link" href="https://www.linkedin.com/company/vertices-network/">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>

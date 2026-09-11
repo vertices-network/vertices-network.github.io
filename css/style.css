@@ -1333,3 +1333,517 @@
     display: block;
   }
 }
+
+/* About page */
+#about-page {
+  color: #555;
+  font-family: 'Roboto', sans-serif;
+}
+
+#about-page .about-hero {
+  background: linear-gradient(135deg, #85deff 0%, #e693ff 100%);
+  background-attachment: scroll;
+  margin-bottom: 0;
+  padding: 105px 0 92px;
+}
+
+#about-page .about-hero .block {
+  color: #353241;
+}
+
+#about-page .about-kicker,
+#about-page .about-section-kicker {
+  color: #655e7a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  line-height: 1.4;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+#about-page .about-hero .block h1 {
+  color: #353241;
+  font-size: clamp(38px, 5vw, 56px);
+  font-weight: 300;
+  letter-spacing: -.02em;
+  line-height: 1.12;
+  margin: 0 0 20px;
+  text-transform: none;
+}
+
+#about-page .about-hero .block > p:last-child {
+  color: #4c4759;
+  font-size: 18px;
+  line-height: 1.65;
+  margin: 0 auto;
+  max-width: 680px;
+}
+
+#about-page .about-intro,
+#about-page .about-principles,
+#about-page .about-experience,
+#about-page .about-founder {
+  padding: 92px 0;
+}
+
+#about-page h2,
+#about-page h3,
+#about-page p {
+  margin-top: 0;
+}
+
+#about-page h2 {
+  color: #353241;
+  font-size: 38px;
+  font-weight: 300;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+#about-page h3 {
+  color: #494452;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+#about-page p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+#about-page .about-lede {
+  color: #4c4759;
+  font-size: 19px;
+  line-height: 1.66;
+}
+
+#about-page .about-fact-card {
+  background: linear-gradient(to bottom left, #85deff, #e693ff);
+  border: 1px solid rgba(255, 255, 255, .7);
+  box-shadow: 0 14px 30px rgba(101, 94, 122, .1);
+  margin-top: 7px;
+  padding: 32px 28px;
+}
+
+#about-page .about-fact-card > span {
+  color: #655e7a;
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  margin-bottom: 38px;
+}
+
+#about-page .about-fact-card strong {
+  color: #3f3a4a;
+  display: block;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+#about-page .about-fact-card p {
+  color: #5d5767;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+#about-page .about-principles {
+  background: #f7fbfe;
+  border-bottom: 1px solid #dfe6ec;
+  border-top: 1px solid #dfe6ec;
+}
+
+#about-page .about-section-heading {
+  margin-bottom: 44px;
+}
+
+#about-page .about-section-heading h2 {
+  margin-bottom: 0;
+}
+
+#about-page .about-principle-card {
+  border-top: 1px solid #cfdde8;
+  min-height: 224px;
+  padding: 22px 18px 0 0;
+}
+
+#about-page .about-principle-card > span {
+  color: #5dade2;
+  display: block;
+  font-family: Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 34px;
+}
+
+#about-page .about-principle-card p {
+  font-size: 14px;
+  line-height: 1.68;
+}
+
+#about-page .about-experience {
+  background: #fff;
+}
+
+#about-page .about-experience-item {
+  border-top: 1px solid #dfe6ec;
+  display: grid;
+  gap: 26px;
+  grid-template-columns: 46px 1fr;
+  padding: 30px 0;
+}
+
+#about-page .about-experience-item:last-child {
+  border-bottom: 1px solid #dfe6ec;
+}
+
+#about-page .about-experience-number {
+  color: #655e7a;
+  font-family: Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  padding-top: 3px;
+}
+
+#about-page .about-experience-label {
+  color: #5dade2;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  margin-bottom: 9px;
+  text-transform: uppercase;
+}
+
+#about-page .about-experience-item h3 {
+  font-size: 25px;
+  font-weight: 300;
+  margin-bottom: 12px;
+}
+
+#about-page .about-experience-item p:last-child {
+  margin-bottom: 0;
+}
+
+#about-page .about-public {
+  background: #f7fbfe;
+  border-bottom: 1px solid #dfe6ec;
+  border-top: 1px solid #dfe6ec;
+  padding: 82px 0;
+}
+
+#about-page .about-public h2 {
+  font-size: 34px;
+}
+
+#about-page .about-public-action {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 34px;
+}
+
+#about-page .about-button {
+  background: #655e7a;
+  border: 1px solid #655e7a;
+  border-radius: 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 13px 20px;
+  transition: background-color .2s ease, transform .2s ease;
+}
+
+#about-page .about-button:hover,
+#about-page .about-button:focus {
+  background: #514b62;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+#about-page .about-text-link {
+  color: #655e7a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#about-page .about-text-link:hover,
+#about-page .about-text-link:focus {
+  color: #514b62;
+}
+
+#about-page .about-founder {
+  background: #fff;
+}
+
+#about-page .about-founder h2 {
+  font-size: 34px;
+}
+
+#about-page .about-signature {
+  align-items: center;
+  display: flex;
+  min-height: 180px;
+}
+
+#about-page .about-signature img {
+  height: auto;
+  max-height: 130px;
+  max-width: 100%;
+}
+
+#about-page .about-contact {
+  background: linear-gradient(135deg, #85deff 0%, #e693ff 100%);
+  padding: 86px 0;
+  text-align: center;
+}
+
+#about-page .about-contact h2 {
+  color: #353241;
+  margin-bottom: 14px;
+}
+
+#about-page .about-contact > .container > .row > div > p:not(.about-section-kicker) {
+  color: #514b62;
+  margin: 0 auto 26px;
+  max-width: 630px;
+}
+
+@media (max-width: 767px) {
+  #about-page .about-hero {
+    padding: 72px 0 66px;
+  }
+
+  #about-page .about-hero .block h1 {
+    font-size: 36px;
+  }
+
+  #about-page .about-intro,
+  #about-page .about-principles,
+  #about-page .about-experience,
+  #about-page .about-founder {
+    padding: 70px 0;
+  }
+
+  #about-page h2,
+  #about-page .about-public h2,
+  #about-page .about-founder h2 {
+    font-size: 31px;
+  }
+
+  #about-page .about-fact-card {
+    margin-top: 30px;
+  }
+
+  #about-page .about-principle-card {
+    min-height: 0;
+    padding-bottom: 26px;
+  }
+
+  #about-page .about-public {
+    padding: 70px 0;
+  }
+
+  #about-page .about-public-action {
+    padding-top: 16px;
+  }
+
+  #about-page .about-signature {
+    min-height: 0;
+    padding-top: 28px;
+  }
+}
+
+/* Lightweight personal About page */
+#about-page .about-hero {
+  background:
+    radial-gradient(circle at 82% 24%, rgba(230, 147, 255, .18), transparent 28%),
+    linear-gradient(135deg, #f8fcff 0%, #edf8ff 100%);
+  border-bottom: 1px solid #e4e9ed;
+  overflow: hidden;
+  padding: 92px 0 78px;
+  position: relative;
+}
+
+#about-page .about-hero::before {
+  background-image:
+    linear-gradient(rgba(93, 173, 226, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(93, 173, 226, .06) 1px, transparent 1px);
+  background-size: 32px 32px;
+  content: '';
+  inset: 0;
+  mask-image: linear-gradient(to right, transparent, #000 52%, #000);
+  pointer-events: none;
+  position: absolute;
+}
+
+#about-page .about-hero .container {
+  position: relative;
+}
+
+#about-page .about-hero .block {
+  text-align: left;
+}
+
+#about-page .about-hero-name {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  margin-bottom: 14px;
+}
+
+#about-page .about-hero .block h1 {
+  font-size: clamp(46px, 5.4vw, 72px);
+  margin: 0;
+}
+
+#about-page .about-hero .block h1 span {
+  color: #5dade2;
+}
+
+#about-page .about-hero .block h2 {
+  color: #353241;
+  font-size: clamp(32px, 3.9vw, 52px);
+  font-weight: 300;
+  letter-spacing: -.02em;
+  line-height: 1.12;
+  margin: 0;
+}
+
+#about-page .about-hero .block > p:last-child {
+  margin: 0;
+  max-width: 560px;
+}
+
+#about-page .about-personal-note {
+  padding: 64px 0 72px;
+}
+
+#about-page .about-personal-note p {
+  max-width: 720px;
+}
+
+#about-page .about-personal-signature {
+  display: block;
+  margin-top: 26px;
+  max-height: 96px;
+  max-width: 180px;
+}
+
+#about-page .about-experience {
+  border-bottom: 1px solid #e4e9ed;
+  border-top: 1px solid #e4e9ed;
+  padding: 72px 0;
+}
+
+#about-page .about-experience .about-section-heading {
+  margin-bottom: 34px;
+}
+
+#about-page .about-experience h2 {
+  font-size: 31px;
+}
+
+#about-page .about-experience-item {
+  gap: 22px;
+  padding: 25px 0;
+}
+
+#about-page .about-experience-item h3 {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+#about-page .about-care {
+  padding: 72px 0;
+}
+
+#about-page .about-care h2,
+#about-page .about-public-light h2 {
+  font-size: 31px;
+}
+
+#about-page .about-care ul {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+}
+
+#about-page .about-care li {
+  border-top: 1px solid #dfe6ec;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.65;
+  padding: 15px 0 15px 24px;
+  position: relative;
+}
+
+#about-page .about-care li::before {
+  color: #5dade2;
+  content: '→';
+  left: 0;
+  position: absolute;
+}
+
+#about-page .about-care li:last-child {
+  border-bottom: 1px solid #dfe6ec;
+}
+
+#about-page .about-public-light {
+  background: #f7fbfe;
+  padding: 64px 0 72px;
+}
+
+#about-page .about-public-light p {
+  margin-bottom: 22px;
+}
+
+#about-page .about-contact-light {
+  background: #fff;
+  padding: 46px 0 58px;
+  text-align: left;
+}
+
+#about-page .about-contact-light > .container > .row > div > p:not(.about-section-kicker) {
+  color: #555;
+  font-size: 17px;
+  margin: 0 0 8px;
+  max-width: none;
+}
+
+#about-page .about-contact-divider {
+  color: #9aa7b3;
+  margin: 0 8px;
+}
+
+@media (max-width: 767px) {
+  #about-page .about-hero {
+    padding: 58px 0 48px;
+  }
+
+  #about-page .about-hero .block h1 {
+    font-size: 38px;
+  }
+
+  #about-page .about-hero .block h2 {
+    font-size: 31px;
+  }
+
+  #about-page .about-personal-note,
+  #about-page .about-experience,
+  #about-page .about-care {
+    padding: 58px 0;
+  }
+
+  #about-page .about-public-light {
+    padding: 58px 0;
+  }
+}
