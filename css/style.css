@@ -263,7 +263,7 @@
 }
 
 #sdk-roadmap .sdk-live-dot {
-  color: #4e9470;
+  color: #27563f;
 }
 
 #sdk-roadmap .sdk-live-dot::before {
@@ -297,6 +297,7 @@
 }
 
 #sdk-roadmap .sdk-flow-index {
+  flex-shrink: 0;
   align-items: center;
   background: rgba(255, 255, 255, .68);
   border: 1px solid rgba(101, 94, 122, .28);
@@ -336,21 +337,25 @@
   border-top: 1px solid rgba(101, 94, 122, .2);
   gap: 8px;
   padding-top: 20px;
+  align-items: center;
+  letter-spacing: normal;
+  text-transform: none;
 }
 
-#sdk-roadmap .sdk-signal-footer span:nth-child(2) {
-  color: #4e9470;
+#sdk-roadmap .sdk-signal-footer code {
+  font-size: 12px;
+}
+
+#sdk-roadmap .sdk-milestone a,
+#sdk-roadmap .sdk-thesis a {
+  color: #23689b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 #sdk-roadmap .sdk-thesis {
-  background: #f7fbfe;
   border-bottom: 1px solid var(--sdk-line);
-  border-top: 1px solid var(--sdk-line);
   padding: 82px 0;
-}
-
-#sdk-roadmap .sdk-thesis .sdk-section-label {
-  color: var(--sdk-blue);
 }
 
 #sdk-roadmap .sdk-thesis-grid {
@@ -366,24 +371,68 @@
   margin-bottom: 0;
 }
 
-#sdk-roadmap .sdk-thesis p {
+#sdk-roadmap .sdk-thesis h2 + p {
+  margin-top: 20px;
+}
+
+#sdk-roadmap .sdk-calculator {
+  align-self: center;
+  background: var(--sdk-mist);
+  border: 1px solid var(--sdk-line);
+  padding: clamp(20px, 3vw, 36px);
+}
+
+#sdk-roadmap .sdk-calculator label,
+#sdk-roadmap .sdk-scale {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+#sdk-roadmap .sdk-calculator output {
+  color: var(--sdk-navy);
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+  padding: 0;
+}
+
+#sdk-roadmap .sdk-calculator input {
+  accent-color: var(--sdk-navy);
+  cursor: pointer;
+  height: 36px;
+  margin: 0;
+  width: 100%;
+}
+
+#sdk-roadmap .sdk-scale,
+#sdk-roadmap .sdk-calculator small {
   color: var(--sdk-muted);
-  font-size: 17px;
+  font-size: 13px;
 }
 
-#sdk-roadmap .sdk-thesis p:last-child {
-  margin-bottom: 0;
+#sdk-roadmap .sdk-estimates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 22px 0;
 }
 
-#sdk-roadmap .sdk-thesis strong {
-  color: var(--sdk-ink);
+#sdk-roadmap .sdk-estimates p {
+  flex: 1 1 155px;
+  font-size: 14px;
+  margin: 0;
+}
+
+#sdk-roadmap .sdk-estimates strong {
+  color: var(--sdk-navy);
+  display: block;
+  font-size: 27px;
+  font-variant-numeric: tabular-nums;
 }
 
 #sdk-roadmap .sdk-foundation,
-#sdk-roadmap .sdk-roadmap-section,
-#sdk-roadmap .sdk-outputs,
-#sdk-roadmap .sdk-guardrails {
-  padding: 110px 0;
+#sdk-roadmap .sdk-roadmap-section {
+  padding: 90px 0;
 }
 
 #sdk-roadmap .sdk-section-heading {
@@ -427,7 +476,7 @@
 }
 
 #sdk-roadmap .sdk-spec-card h3 {
-  font-size: 20px;
+  font-size: 26px;
   line-height: 1.25;
   margin-bottom: 16px;
 }
@@ -436,41 +485,6 @@
   font-size: 14px;
   line-height: 1.7;
   margin-bottom: 0;
-}
-
-#sdk-roadmap .sdk-protocol-line {
-  align-items: center;
-  background: var(--sdk-mist);
-  border: 1px solid var(--sdk-line);
-  color: #496174;
-  display: flex;
-  font-family: Menlo, Monaco, Consolas, monospace;
-  font-size: 10px;
-  font-weight: 700;
-  justify-content: space-between;
-  letter-spacing: .08em;
-  overflow: hidden;
-  padding: 20px 22px;
-  white-space: nowrap;
-}
-
-#sdk-roadmap .sdk-protocol-line i {
-  background: #a9bbca;
-  height: 1px;
-  margin: 0 12px;
-  min-width: 22px;
-  position: relative;
-  width: 100%;
-}
-
-#sdk-roadmap .sdk-protocol-line i::after {
-  border-bottom: 3px solid transparent;
-  border-left: 4px solid #a9bbca;
-  border-top: 3px solid transparent;
-  content: '';
-  position: absolute;
-  right: -1px;
-  top: -2px;
 }
 
 #sdk-roadmap .sdk-roadmap-section {
@@ -495,16 +509,6 @@
   padding: 8px 10px;
   text-transform: uppercase;
   white-space: nowrap;
-}
-
-#sdk-roadmap .sdk-status-current {
-  background: #e4f7e9;
-  color: #387e52;
-}
-
-#sdk-roadmap .sdk-status-planned {
-  background: #edf1f4;
-  color: #718394;
 }
 
 #sdk-roadmap .sdk-timeline {
@@ -581,27 +585,26 @@
 }
 
 #sdk-roadmap .sdk-milestone-meta span {
-  color: var(--sdk-blue);
+  color: #296991;
   font-family: Menlo, Monaco, Consolas, monospace;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: .12em;
 }
 
-#sdk-roadmap .sdk-milestone-meta span:last-child {
-  color: #718394;
-}
-
-#sdk-roadmap .sdk-milestone-meta .sdk-status {
-  color: inherit;
+#sdk-roadmap .sdk-milestone-meta .sdk-status-ready {
+  background: #e6f4ff;
+  color: #23689b;
 }
 
 #sdk-roadmap .sdk-milestone-meta .sdk-status-current {
-  color: #387e52;
+  background: #e4f7e9;
+  color: #306945;
 }
 
 #sdk-roadmap .sdk-milestone-meta .sdk-status-planned {
-  color: #718394;
+  background: #edf1f4;
+  color: #526476;
 }
 
 #sdk-roadmap .sdk-milestone h3 {
@@ -614,29 +617,6 @@
   list-style: none;
   margin: 25px 0 28px;
   padding: 0;
-}
-
-#sdk-roadmap .sdk-current-focus {
-  align-items: baseline;
-  background: #edf9f0;
-  border-left: 3px solid #82c99a;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 12px;
-  margin: 24px 0 -2px;
-  padding: 12px 14px;
-}
-
-#sdk-roadmap .sdk-current-focus strong {
-  color: #387e52;
-  font-size: 11px;
-  letter-spacing: .07em;
-  text-transform: uppercase;
-}
-
-#sdk-roadmap .sdk-current-focus span {
-  color: #53715d;
-  font-size: 13px;
 }
 
 #sdk-roadmap .sdk-milestone li {
@@ -665,6 +645,7 @@
   gap: 14px;
   grid-template-columns: 86px 1fr;
   padding: 17px 18px;
+  margin-top: 22px;
 }
 
 #sdk-roadmap .sdk-gate strong,
@@ -682,107 +663,6 @@
 #sdk-roadmap .sdk-gate span {
   color: #53716b;
   font-family: 'Roboto', sans-serif;
-}
-
-#sdk-roadmap .sdk-stretch {
-  border: 1px dashed #c4d1dc;
-  color: #536779;
-  font-family: 'Roboto', sans-serif;
-  font-size: 12px;
-  line-height: 1.65;
-  margin: -10px 0 18px;
-  padding: 14px 16px;
-}
-
-#sdk-roadmap .sdk-stretch span {
-  color: #b1741a;
-  font-family: Menlo, Monaco, Consolas, monospace;
-  font-weight: 700;
-  margin-right: 8px;
-}
-
-#sdk-roadmap .sdk-output-grid {
-  border-left: 1px solid var(--sdk-line);
-  border-top: 1px solid var(--sdk-line);
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-#sdk-roadmap .sdk-output-grid li {
-  border-bottom: 1px solid var(--sdk-line);
-  border-right: 1px solid var(--sdk-line);
-  display: flex;
-  gap: 18px;
-  min-height: 180px;
-  padding: 28px 24px;
-}
-
-#sdk-roadmap .sdk-output-grid li > span {
-  color: var(--sdk-blue);
-  font-family: Menlo, Monaco, Consolas, monospace;
-  font-size: 11px;
-  font-weight: 700;
-  padding-top: 3px;
-}
-
-#sdk-roadmap .sdk-output-grid strong {
-  color: var(--sdk-ink);
-  display: block;
-  font-size: 16px;
-  margin-bottom: 10px;
-}
-
-#sdk-roadmap .sdk-output-grid p {
-  font-size: 13px;
-  line-height: 1.65;
-  margin-bottom: 0;
-}
-
-#sdk-roadmap .sdk-guardrails {
-  background: #fff;
-  padding-top: 0;
-}
-
-#sdk-roadmap .sdk-guardrail-card {
-  background: #f8fbfd;
-  border: 1px solid var(--sdk-line);
-  padding: 52px;
-}
-
-#sdk-roadmap .sdk-guardrail-card .sdk-section-label {
-  color: var(--sdk-blue);
-}
-
-#sdk-roadmap .sdk-guardrail-card h2 {
-  font-size: 38px;
-  margin-bottom: 36px;
-}
-
-#sdk-roadmap .sdk-guardrail-grid {
-  display: grid;
-  gap: 0;
-  grid-template-columns: 1fr 1fr;
-}
-
-#sdk-roadmap .sdk-guardrail-grid p {
-  border-top: 1px solid var(--sdk-line);
-  color: var(--sdk-muted);
-  font-size: 14px;
-  margin: 0;
-  padding: 18px 36px 18px 24px;
-  position: relative;
-}
-
-#sdk-roadmap .sdk-guardrail-grid p::before {
-  color: var(--sdk-blue);
-  content: '×';
-  font-family: 'Roboto', sans-serif;
-  font-weight: 700;
-  left: 0;
-  position: absolute;
 }
 
 #sdk-roadmap .sdk-cta {
@@ -856,11 +736,6 @@
     grid-template-columns: 1fr;
   }
 
-  #sdk-roadmap .sdk-spec-grid,
-  #sdk-roadmap .sdk-output-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   #sdk-roadmap .sdk-cta-actions {
     align-items: flex-start;
   }
@@ -881,7 +756,7 @@
   }
 
   #sdk-roadmap .sdk-hero h1 {
-    font-size: 42px;
+    font-size: clamp(30px, 9.5vw, 42px);
   }
 
   #sdk-roadmap .sdk-lede {
@@ -905,8 +780,6 @@
   #sdk-roadmap .sdk-thesis,
   #sdk-roadmap .sdk-foundation,
   #sdk-roadmap .sdk-roadmap-section,
-  #sdk-roadmap .sdk-outputs,
-  #sdk-roadmap .sdk-guardrails,
   #sdk-roadmap .sdk-cta {
     padding: 72px 0;
   }
@@ -917,9 +790,7 @@
     font-size: 34px;
   }
 
-  #sdk-roadmap .sdk-spec-grid,
-  #sdk-roadmap .sdk-output-grid,
-  #sdk-roadmap .sdk-guardrail-grid {
+  #sdk-roadmap .sdk-spec-grid {
     grid-template-columns: 1fr;
   }
 
@@ -927,33 +798,9 @@
     margin-bottom: 28px;
   }
 
-  #sdk-roadmap .sdk-protocol-line {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-    padding-left: 28px;
-  }
-
-  #sdk-roadmap .sdk-protocol-line i {
-    height: 16px;
-    margin: 0 0 0 4px;
-    min-width: 1px;
-    width: 1px;
-  }
-
-  #sdk-roadmap .sdk-protocol-line i::after {
-    border-left: 3px solid transparent;
-    border-right: 3px solid transparent;
-    border-top: 4px solid #a9bbca;
-    bottom: -1px;
-    left: -2px;
-    right: auto;
-    top: auto;
-  }
-
   #sdk-roadmap .sdk-milestone {
     gap: 14px;
-    grid-template-columns: 42px 1fr;
+    grid-template-columns: 42px minmax(0, 1fr);
   }
 
   #sdk-roadmap .sdk-milestone-rail span {
@@ -964,7 +811,8 @@
   }
 
   #sdk-roadmap .sdk-milestone-content {
-    padding: 26px 22px 28px;
+    overflow-wrap: anywhere;
+    padding: 24px clamp(14px, 4vw, 22px);
   }
 
   #sdk-roadmap .sdk-milestone h3 {
@@ -973,14 +821,6 @@
 
   #sdk-roadmap .sdk-gate {
     grid-template-columns: 1fr;
-  }
-
-  #sdk-roadmap .sdk-output-grid li {
-    min-height: 0;
-  }
-
-  #sdk-roadmap .sdk-guardrail-card {
-    padding: 32px 24px;
   }
 }
 

@@ -1,9 +1,10 @@
 ---
 layout: page
-title: Physical AI & Economy of Things | Vertices SDK
-description: "A Rust, Zephyr-ready trust layer for Physical AI and the Economy of Things: hardware-rooted identity, verifiable observations, and policy-controlled economic capabilities."
+title: Vertices SDK roadmap | Verifiable sensor data
+description: "Explore hybrid signatures, Merkle proofs and embedded benchmarks in the Vertices SDK. See what works today and what we plan to test on hardware."
 permalink: /sdk/
-og_image: /img/sdk-roadmap-og.png
+og_image: /img/logo_title_vertical_background.png
+docs: https://docs.vertices.network
 ---
 
 <main id="sdk-roadmap">
@@ -11,108 +12,45 @@ og_image: /img/sdk-roadmap-og.png
     <div class="sdk-shell">
       <div class="sdk-hero-grid">
         <div class="sdk-hero-copy">
-          <p class="sdk-kicker">Vertices SDK · Physical AI &amp; Economy of Things</p>
-          <h1>Verifiable machines,<br><span>built from the device up.</span></h1>
+          <p class="sdk-kicker">Vertices SDK · Embedded Rust &amp; C</p>
+          <h1>Sign at the source.<br><span>Verify anywhere.</span></h1>
           <p class="sdk-lede">
-            We are building a Rust, Zephyr-ready trust layer for Physical AI and the Economy of
-            Things—so constrained devices can create authenticated observations, prove their
-            identity, and participate in the internet economy under explicit policy.
+            The Vertices SDK pairs Ed25519 with quantum-resistant ML-DSA-65.
+            A device can sign up to 256 sensor readings together. A Merkle proof lets
+            you verify one reading offline without seeing the others.
           </p>
           <div class="sdk-actions">
             <a class="sdk-button sdk-button-primary" href="#roadmap">Explore the roadmap</a>
-            <a class="sdk-button sdk-button-secondary" href="https://github.com/vertices-network/vertices-sdk">View the SDK on GitHub <span aria-hidden="true">↗</span></a>
+            <a class="sdk-button sdk-button-secondary" href="{{ page.docs }}/">Read the docs <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
-        <div class="sdk-signal-card" aria-label="Vertices protocol flow">
+        <div class="sdk-signal-card" role="group" aria-label="Five-reading simulator example">
           <div class="sdk-signal-topline">
-            <span>PROTOCOL / V0.1</span>
-            <span class="sdk-live-dot">IN DEVELOPMENT</span>
+            <span>Batch demo</span>
+            <span class="sdk-live-dot">Runs locally</span>
           </div>
           <div class="sdk-flow-stack">
             <div class="sdk-flow-node">
               <span class="sdk-flow-index">01</span>
-              <div><strong>Physical device</strong><small>Sensor + secure credentials</small></div>
+              <div><strong>Collect five readings</strong><small>Build a SHA-384 Merkle tree</small></div>
             </div>
             <span class="sdk-flow-arrow" aria-hidden="true">↓</span>
             <div class="sdk-flow-node">
               <span class="sdk-flow-index">02</span>
-              <div><strong>Signed observation</strong><small>Deterministic CBOR + Ed25519</small></div>
+              <div><strong>Sign one batch header</strong><small>Both signatures cover the root and sequence range</small></div>
             </div>
             <span class="sdk-flow-arrow" aria-hidden="true">↓</span>
             <div class="sdk-flow-node">
               <span class="sdk-flow-index">03</span>
-              <div><strong>Public verification</strong><small>Commitment anchored on Base</small></div>
+              <div><strong>Verify reading 3</strong><small>Rebuild the root and check both signatures</small></div>
             </div>
           </div>
           <div class="sdk-signal-footer">
-            <span>PHYSICAL AI</span><span>VERIFIED EVIDENCE</span><span>ECONOMY OF THINGS</span>
+            <a class="sdk-text-link" href="{{ page.docs }}/quickstart/">Run the demo <span aria-hidden="true">↗</span></a>
+            <code>just batch-demo</code>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sdk-thesis">
-    <div class="sdk-shell">
-      <p class="sdk-section-label">The product thesis</p>
-      <div class="sdk-thesis-grid">
-        <h2>Physical AI needs evidence<br>it can trust.</h2>
-        <div>
-          <p>
-            Physical AI becomes useful when it can reason about a current, attributable signal
-            from a real machine—not just data from an unknown source. A device should be able to
-            answer three questions: <strong>Who am I?</strong> <strong>What did I observe?</strong>
-            and, only once those answers are trustworthy, <strong>What am I allowed to buy?</strong>
-          </p>
-          <p>
-            Vertices supplies the embedded trust layer between physical systems and digital
-            services. Our path is deliberately staged: open protocol → embedded identity SDK →
-            Economy of Things infrastructure. Each step has a proof gate before the next begins.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sdk-foundation">
-    <div class="sdk-shell">
-      <div class="sdk-section-heading">
-        <div>
-          <p class="sdk-section-label">What ships first</p>
-          <h2>A compact protocol for trustworthy observations.</h2>
-        </div>
-        <p>
-          The first release proves one complete path from sensor data to an independently
-          auditable public commitment.
-        </p>
-      </div>
-
-      <div class="sdk-spec-grid">
-        <article class="sdk-spec-card">
-          <span class="sdk-spec-tag">EVIDENCE</span>
-          <h3>One signed representation</h3>
-          <p>Every observation uses deterministic CBOR, SHA-256, and an Ed25519 signature so any verifier can reproduce exactly what the device signed.</p>
-        </article>
-        <article class="sdk-spec-card">
-          <span class="sdk-spec-tag">AUTHORIZATION</span>
-          <h3>Separate keys, separate jobs</h3>
-          <p>Ed25519 proves the observation. A separately managed secp256k1 credential authorizes the Base transaction. Both can rotate independently.</p>
-        </article>
-        <article class="sdk-spec-card">
-          <span class="sdk-spec-tag">PRIVACY</span>
-          <h3>Proof on-chain, data off-chain</h3>
-          <p>Base records the commitment, sequence, and metadata reference. Raw sensor bodies stay off-chain and keep their application-specific format.</p>
-        </article>
-      </div>
-
-      <div class="sdk-protocol-line" aria-label="First release protocol sequence">
-        <span>OBSERVATION</span><i aria-hidden="true"></i>
-        <span>CANONICAL CBOR</span><i aria-hidden="true"></i>
-        <span>ED25519</span><i aria-hidden="true"></i>
-        <span>EIP-1559</span><i aria-hidden="true"></i>
-        <span>BASE SEPOLIA</span><i aria-hidden="true"></i>
-        <span>VERIFY</span>
       </div>
     </div>
   </section>
@@ -121,123 +59,127 @@ og_image: /img/sdk-roadmap-og.png
     <div class="sdk-shell">
       <div class="sdk-section-heading sdk-roadmap-heading">
         <div>
-          <p class="sdk-section-label">The roadmap</p>
-          <h2>Four proof-driven chapters.</h2>
+          <p class="sdk-section-label">SDK roadmap · December 2026</p>
+          <h2>From an offline proof to a sensor in the field.</h2>
         </div>
-        <p>
-          This is a sequence of evidence, not a feature checklist. Timing follows the success
-          gates: we advance when the previous claim works on real hardware and can be verified by others.
-        </p>
+        <p>Today you can verify a simulated reading on your laptop. Our proposed next test is to cut power to a sensor mid-batch and check which readings survive.</p>
       </div>
 
       <div class="sdk-timeline">
+        <article class="sdk-milestone">
+          <div class="sdk-milestone-rail"><span>01</span><i aria-hidden="true"></i></div>
+          <div class="sdk-milestone-content">
+            <div class="sdk-milestone-meta"><span>Reference implementation</span><span class="sdk-status sdk-status-ready">Available</span></div>
+            <h3>Verify a single reading offline</h3>
+            <p>The Rust core uses fixed buffers and runs without a heap. Rust and C applications can build proofs. The verifier checks the original payload, metadata URI, Merkle path and both signatures against independently trusted public keys.</p>
+            <ul>
+              <li>Run the <a href="{{ page.docs }}/quickstart/">five-reading demo</a>, then change one byte and watch verification fail.</li>
+              <li>Try the <a href="{{ page.docs }}/batch-anchor/">local Base registry</a> for an optional publication record. Raw readings stay off-chain.</li>
+            </ul>
+            <div class="sdk-gate"><strong>Scope</strong><span>A valid proof ties the bytes to the enrolled keys. Sensor accuracy and freshness require separate checks.</span></div>
+          </div>
+        </article>
+
         <article class="sdk-milestone sdk-milestone-current">
-          <div class="sdk-milestone-rail">
-            <span>01</span>
-            <i aria-hidden="true"></i>
-          </div>
+          <div class="sdk-milestone-rail"><span>02</span><i aria-hidden="true"></i></div>
           <div class="sdk-milestone-content">
-            <div class="sdk-milestone-meta"><span>FOUNDATION + P1</span><span>PROTOCOL → DEVICE</span><span class="sdk-status sdk-status-current">In progress</span></div>
-            <h3>Prove the protocol, then make the ESP32 real.</h3>
-            <p>First, a desktop reference device signs, submits, and independently verifies a complete Base Sepolia flow. Then the unchanged protocol moves to an ESP32 with Wi-Fi, a sensor, two keys, and a monotonic sequence source.</p>
-            <div class="sdk-current-focus"><strong>Current focus</strong><span>Desktop end-to-end flow and ESP32 validation.</span></div>
+            <div class="sdk-milestone-meta"><span>Embedded integration</span><span class="sdk-status sdk-status-current">Up next</span></div>
+            <h3>Keep readings verifiable through a power cut</h3>
+            <p>We run the same <a href="{{ page.docs }}/embedded/">benchmark</a> on a host with POSIX or Embassy and in QEMU with Zephyr. An earlier <a href="#measurements">ESP32-C6 test</a> measured the signing cost on silicon.</p>
             <ul>
-              <li>Publish the SDK skeleton, registry contract, testnet details, and integration guide.</li>
-              <li>Measure flash, RAM, signing latency, network overhead, energy, and recovery behavior.</li>
-              <li>Keep production crates allocator-free and <code>no_std</code> under cross-compilation.</li>
+              <li>Connect a live sensor, persistent storage and a radio. Measure RAM, flash, latency and energy per reading.</li>
+              <li>Interrupt the device during collection and upload. Recover the sequence counter and retry delivery after reconnecting.</li>
             </ul>
-            <div class="sdk-gate"><strong>Proof gate</strong><span>A third party can verify that device X signed an observation and its authorized machine account anchored it.</span></div>
+            <div class="sdk-gate"><strong>Success</strong><span>An independent receiver verifies each recovered reading, rejects duplicates and flags any gaps after restart.</span></div>
           </div>
         </article>
 
         <article class="sdk-milestone">
-          <div class="sdk-milestone-rail">
-            <span>02</span>
-            <i aria-hidden="true"></i>
-          </div>
+          <div class="sdk-milestone-rail"><span>03</span><i aria-hidden="true"></i></div>
           <div class="sdk-milestone-content">
-            <div class="sdk-milestone-meta"><span>P2 + P3</span><span>DEVICE → TRUSTED DEVICE</span><span class="sdk-status sdk-status-planned">Planned</span></div>
-            <h3>Root identity in hardware and bind it to firmware.</h3>
-            <p>The signer abstraction becomes a real security boundary with an SE050 secure-element backend and a path to secure MCUs. Registration then links the device to an approved firmware measurement and provisioning state.</p>
-            <ul>
-              <li>Generate or provision non-exportable observation and EVM credentials.</li>
-              <li>Demonstrate that private key material never enters application logic.</li>
-              <li>Add privacy-conscious firmware measurement, update, and rollback policies.</li>
-            </ul>
-            <div class="sdk-stretch"><span>STRETCH / P3A</span> Add a versioned hardware-state attestation that can prove secure boot, lifecycle, anti-rollback, debug-lock, and approved firmware state.</div>
-            <div class="sdk-gate"><strong>Proof gate</strong><span>A verifier can link an observation to registered hardware running approved firmware—and reject an untrusted state.</span></div>
+            <div class="sdk-milestone-meta"><span>Device identity</span><span class="sdk-status sdk-status-planned">Planned</span></div>
+            <h3>Connect signing keys to hardware and firmware</h3>
+            <p>The SE050 prototype covers Ed25519 in simulation. We plan to test a physical secure element, evaluate separate protection for ML-DSA keys and bind enrollment to a firmware measurement.</p>
+            <div class="sdk-gate"><strong>Success</strong><span>A verifier can identify the board and approved firmware after an update, and reject a rollback. The security review documents how each key is protected.</span></div>
           </div>
         </article>
 
         <article class="sdk-milestone">
-          <div class="sdk-milestone-rail">
-            <span>03</span>
-            <i aria-hidden="true"></i>
-          </div>
+          <div class="sdk-milestone-rail"><span>04</span><i aria-hidden="true"></i></div>
           <div class="sdk-milestone-content">
-            <div class="sdk-milestone-meta"><span>P4 + P5 + P6</span><span>ONE DEVICE → FLEET</span><span class="sdk-status sdk-status-planned">Planned</span></div>
-            <h3>Make identity operable across a device lifecycle.</h3>
-            <p>Move from a demo credential to a fleet-ready operational model: factory provisioning, registration, operator assignment, ownership transfer, rotation, recovery, and retirement.</p>
-            <ul>
-              <li>Keep ownership, observation keys, economic accounts, and firmware signers as distinct roles.</li>
-              <li>Prototype smart accounts only if session keys, recovery, or spend policy improve the customer case.</li>
-              <li>Evaluate relaying and batching so devices can publish without each one managing ETH.</li>
-            </ul>
-            <div class="sdk-gate"><strong>Proof gate</strong><span>A repeatable, auditable fleet flow publishes device evidence without per-device gas management.</span></div>
+            <div class="sdk-milestone-meta"><span>Fleet operations</span><span class="sdk-status sdk-status-planned">Planned</span></div>
+            <h3>Manage a device from enrollment to retirement</h3>
+            <p>Take the <a href="{{ page.docs }}/security/">offline key rotation and revocation rules</a> into factory provisioning and ownership transfers. Test a relay that pays publishing fees on behalf of the fleet.</p>
+            <div class="sdk-gate"><strong>Success</strong><span>An operator can transfer a device and rotate its keys while preserving valid historical evidence. A relay cannot alter a reading without detection.</span></div>
           </div>
         </article>
 
         <article class="sdk-milestone sdk-milestone-last">
-          <div class="sdk-milestone-rail">
-            <span>04</span>
-          </div>
+          <div class="sdk-milestone-rail"><span>05</span></div>
           <div class="sdk-milestone-content">
-            <div class="sdk-milestone-meta"><span>P7 + P8</span><span>PHYSICAL AI → ECONOMIC UTILITY</span><span class="sdk-status sdk-status-planned">Planned</span></div>
-            <h3>Validate one customer use case, then enable one purchase.</h3>
-            <p>We will choose a focused DePIN or device-manufacturer workflow where trusted machine data helps a Physical AI workflow unlock a real transaction. Only after that value is proven do we add constrained machine-to-machine commerce through x402.</p>
-            <ul>
-              <li>Run real hardware with a design partner in a specific sensor workflow.</li>
-              <li>Create <code>vertices-x402</code> as a transport-independent, allocator-free payment-policy engine.</li>
-              <li>Separate capability, spend limit, and immediate action intent before any signature is requested.</li>
-            </ul>
-            <div class="sdk-gate"><strong>Proof gate</strong><span>A real device buys one narrowly scoped internet service under explicit policy—and a customer can explain why it is worth paying for.</span></div>
+            <div class="sdk-milestone-meta"><span>Partner pilot</span><span class="sdk-status sdk-status-planned">Exploratory</span></div>
+            <h3>Test a decision that depends on verified data</h3>
+            <p>Could an energy operator use a signed meter reading to approve a payout? We want to test one such workflow with a device manufacturer and measure the cost of verification.</p>
+            <div class="sdk-gate"><strong>Decision</strong><span>Only explore a device purchase through x402 if a partner needs it. The operator would have to approve the service and set a spending limit first.</span></div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="sdk-outputs">
+  <section class="sdk-thesis" id="batch-size">
+    <div class="sdk-shell">
+      <div class="sdk-thesis-grid">
+        <div>
+          <p class="sdk-section-label">Batch size calculator</p>
+          <h2>How long can a reading wait?</h2>
+          <p>Both signatures take 3,373 bytes together. Storing them once per batch spreads that cost across many readings. The first reading waits longer for the batch to fill.</p>
+          <p>A <a href="{{ page.docs }}/merkle/">standalone proof</a> still carries both full signatures and the Merkle path.</p>
+        </div>
+        <div class="sdk-calculator">
+          <label for="reading-count">Readings per batch <output id="batch-count" for="reading-count">256</output></label>
+          <input id="reading-count" type="range" min="1" max="256" value="256" disabled>
+          <div class="sdk-scale" aria-hidden="true"><span>1</span><span>256</span></div>
+          <div class="sdk-estimates" aria-live="polite" aria-atomic="true">
+            <p><strong id="signature-share">13.18 B</strong>Signature bytes per reading</p>
+            <p><strong id="batch-wait">255 s</strong>First reading’s wait at 1 Hz</p>
+          </div>
+          <small>Assumes one reading per second. Excludes signing time, proof data and transport.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="{{ site.baseurl }}/js/sdk-batch.js" defer></script>
+
+  <section class="sdk-foundation" id="measurements">
     <div class="sdk-shell">
       <div class="sdk-section-heading">
         <div>
-          <p class="sdk-section-label">Where this leads</p>
-          <h2>Six concrete outcomes.</h2>
+          <p class="sdk-section-label">Hardware measurements · ESP32-C6-Pico</p>
+          <h2>Faster signing uses more stack.</h2>
         </div>
-        <p>By the end of this roadmap, we intend to have a complete body of code, hardware evidence, operating practice, and customer learning.</p>
+        <p>At 160 MHz, the full configuration signed batches about twice as fast and used 52,208 more bytes of stack. We compared 36 matched pairs with fixed test keys and randomness.</p>
       </div>
-      <ol class="sdk-output-grid">
-        <li><span>01</span><div><strong>Rust SDK</strong><p>A production-quality, allocator-free core with stable protocol, crypto, Base, and adapter boundaries.</p></div></li>
-        <li><span>02</span><div><strong>ESP32 reference</strong><p>A real sensor producing signed observations and anchoring commitments on Base.</p></div></li>
-        <li><span>03</span><div><strong>Hardware-rooted keys</strong><p>Secure-element and secure-hardware paths with non-exportable credentials.</p></div></li>
-        <li><span>04</span><div><strong>Verifiable machine identity</strong><p>Hardware identity, firmware measurement, and optional state attestation in one model.</p></div></li>
-        <li><span>05</span><div><strong>Relayed publishing</strong><p>A fleet-suitable route that removes per-device gas management.</p></div></li>
-        <li><span>06</span><div><strong>One policy-controlled purchase</strong><p>An x402 service purchase completed by real hardware with a design partner.</p></div></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="sdk-guardrails">
-    <div class="sdk-shell">
-      <div class="sdk-guardrail-card">
-        <p class="sdk-section-label">Deliberate boundaries</p>
-        <h2>What we are not building.</h2>
-        <div class="sdk-guardrail-grid">
-          <p>A general-purpose crypto wallet for IoT.</p>
-          <p>On-chain storage for raw or sensitive sensor data.</p>
-          <p>A multi-chain platform before the Base path proves useful.</p>
-          <p>Payments or physical actuation before identity and evidence are trustworthy.</p>
-        </div>
+      <div class="sdk-spec-grid">
+        <article class="sdk-spec-card">
+          <span class="sdk-spec-tag">REDUCED RAM</span>
+          <h3>245.154 ms</h3>
+          <p>Median hybrid signing time<br>39,284 bytes of peak task stack</p>
+        </article>
+        <article class="sdk-spec-card">
+          <span class="sdk-spec-tag">FULL MEMORY</span>
+          <h3>114.823 ms</h3>
+          <p>Median hybrid signing time<br>91,492 bytes of peak task stack</p>
+        </article>
+        <article class="sdk-spec-card">
+          <span class="sdk-spec-tag">TEST CONDITIONS</span>
+          <h3>RAM-only benchmark</h3>
+          <p>This earlier build excluded radio, TLS and persistent storage. The portable ML-DSA signer is experimental.</p>
+        </article>
+      </div>
+      <div class="sdk-actions">
+        <a class="sdk-button sdk-button-primary" href="{{ page.docs }}/benchmarks/">Compare batch sizes <span aria-hidden="true">↗</span></a>
+        <a class="sdk-button sdk-button-secondary" href="{{ page.docs }}/agents/">Guide for AI agents <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
@@ -247,11 +189,11 @@ og_image: /img/sdk-roadmap-og.png
       <div class="sdk-cta-card">
         <div>
           <p class="sdk-section-label">Build with us</p>
-          <h2>Could trusted physical evidence unlock a valuable Physical AI or Economy of Things workflow?</h2>
+          <h2>Which sensor reading would you like to verify in the field?</h2>
         </div>
         <div class="sdk-cta-actions">
           <a class="sdk-button sdk-button-light" href="mailto:cyril@vertices.network">Start a conversation</a>
-          <a class="sdk-text-link" href="https://github.com/vertices-network/vertices-sdk">Follow the open-source SDK <span aria-hidden="true">↗</span></a>
+          <a class="sdk-text-link" href="https://github.com/vertices-network/vertices-sdk">View the SDK on GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>

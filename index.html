@@ -105,15 +105,14 @@ og_image: /img/home-og.png
       <div class="row home-public-grid">
         <div class="col-md-6">
           <p class="home-section-kicker">Built in public</p>
-          <h2>Exploring what trusted machines can do next.</h2>
+          <h2>Can you verify a reading after it leaves the sensor?</h2>
           <p class="home-public-lede">
-            Alongside client work, Vertices Network is building the Vertices SDK in public: an
-            open-source initiative for verifiable devices, Physical AI, and the Economy of Things.
+            The open-source Vertices SDK lets embedded devices sign a batch of readings.
+            A verifier can check one reading offline using a Merkle proof and the device’s trusted public keys.
           </p>
           <p>
-            It is a practical R&amp;D effort rooted in the same embedded expertise we bring to client
-            products—machine identity, trustworthy physical evidence, and policy-controlled
-            economic capabilities.
+            We’ve measured hybrid signing on a microcontroller. Next, we plan to test how
+            a sensor can recover after a power cut and deliver readings without duplicates.
           </p>
           <div class="home-public-actions">
             <a class="btn home-button home-button-dark" href="{{ site.baseurl }}/sdk/">Explore the SDK roadmap</a>
@@ -125,17 +124,17 @@ og_image: /img/home-og.png
             <div class="home-sdk-card-topline"><span>VERTICES SDK</span><span>IN DEVELOPMENT</span></div>
             <div class="home-sdk-card-item">
               <span>01</span>
-              <div><strong>Machine identity</strong><small>Know which device is speaking.</small></div>
+              <div><strong>Hybrid signatures</strong><small>Pair Ed25519 with quantum-resistant ML-DSA-65.</small></div>
             </div>
             <div class="home-sdk-card-item">
               <span>02</span>
-              <div><strong>Verifiable evidence</strong><small>Prove what a device observed.</small></div>
+              <div><strong>Merkle batches</strong><small>Share one signature pair across up to 256 readings.</small></div>
             </div>
             <div class="home-sdk-card-item">
               <span>03</span>
-              <div><strong>Economic capability</strong><small>Allow narrow actions under policy.</small></div>
+              <div><strong>Offline verification</strong><small>Check one reading without disclosing the others.</small></div>
             </div>
-            <p class="home-sdk-card-footer">Physical AI · Economy of Things</p>
+            <p class="home-sdk-card-footer">Embedded Rust · C API</p>
           </div>
         </div>
       </div>
